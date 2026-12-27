@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ReProgman/ReProgman.csproj" />
+    <Project Path="src/ReProgman.Model/ReProgman.Model.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/ReProgman.Model.Tests/ReProgman.Model.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/ReProgman.IconExport/ReProgman.IconExport.csproj" />
+  </Folder>
+  <Project Path="Wallpaper/Wallpaper.csproj" Id="e5bae096-473d-4681-bf40-5fb5f2df1207" />
+</Solution>

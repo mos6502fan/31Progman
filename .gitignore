@@ -1,0 +1,50 @@
+# .NET build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.DotSettings.user
+
+# Publish output
+publish/
+**/publish/
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+*.nuget.g.props
+*.nuget.g.targets
+
+# Debug / symbols
+*.pdb
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.ipdb
+*.exp
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp
+*.tmp
+*.temp
+
+# ReProgman specific: don't commit generated runtime files
+ReProgman.ini
+Groups.ini
